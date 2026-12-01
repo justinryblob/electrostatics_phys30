@@ -1,1 +1,0 @@
-# electrostatics_phys30
